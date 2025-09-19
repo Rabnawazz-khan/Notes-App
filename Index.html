@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notes App</title>
+  <link rel="icon" type="image/png" href="Notes icon.webp">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="top-bar">
+      <button id="themeToggle" onclick="toggleTheme()">🌙</button>
+    </div>
+
+    <!-- Heading -->
+    <div class="title">
+      <h1>📝 Notes App</h1>
+    </div>
+
+    <!-- Search Bar -->
+    <input type="text" id="searchInput" placeholder="🔍 Search notes..." onkeyup="searchNotes()">
+
+    <div class="note-input">
+      <textarea id="noteInput" placeholder="Write your note..."></textarea>
+      <button onclick="addNote()">➕ Add Note</button>
+      <button class="clear-btn" onclick="clearAllNotes()">🧹 Clear All</button>
+      <button class="download-btn" onclick="downloadNotes()">📥 Download Notes</button>
+    </div>
+
+    <ul id="noteList"></ul>
+  </div>
+
+  
+  <div id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
